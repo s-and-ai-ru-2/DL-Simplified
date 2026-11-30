@@ -1,0 +1,36 @@
+{
+  "task_id": "R42-T040",
+  "title": "Image colourisation - autoencoder: Saved-model interface",
+  "repository": "s-and-ai-ru-2/DL-Simplified",
+  "base_branch": "main",
+  "working_branch": "R42-T040",
+  "status": "completed",
+  "simulated_data_only": true,
+  "bounds": {
+    "max_samples": 32,
+    "fixture_samples": 6,
+    "in_features": 16,
+    "latent_dim": 4,
+    "out_features": 16,
+    "schema_version": "1.0.0",
+    "seed": 42,
+    "device": "cpu"
+  },
+  "files_created": [
+    "course-labs/r42-t040/__init__.py",
+    "course-labs/r42-t040/fixture.json",
+    "course-labs/r42-t040/pipeline.py",
+    "course-labs/r42-t040/test_pipeline.py",
+    "course-labs/r42-t040/README.md",
+    "work/R42-T040/environment.txt",
+    "work/R42-T040/test_results.log",
+    "work/R42-T040/summary.json"
+  ],
+  "verification": {
+    "command": "python3 -m unittest discover -s course-labs/r42-t040 -p \"test_*.py\"",
+    "tests_run": 5,
+    "tests_passed": 5,
+    "tests_failed": 0,
+    "tests_errors": 0
+  }
+}

@@ -1,0 +1,15 @@
+test_deliberate_assertion_failure (test_pipeline.TestSavedModelInterface.test_deliberate_assertion_failure)
+Ensure test check exits non-zero if expected assertion is altered. ... ok
+test_fixture_schema_and_group_splits (test_pipeline.TestSavedModelInterface.test_fixture_schema_and_group_splits)
+Verify fixture contains 6 samples of 4x4 images with non-overlapping group splits. ... ok
+test_prediction_input_validation (test_pipeline.TestSavedModelInterface.test_prediction_input_validation)
+Verify prediction function rejects corrupted shapes or missing fields. ... ok
+test_save_and_reload_predictions_agree_within_tolerance (test_pipeline.TestSavedModelInterface.test_save_and_reload_predictions_agree_within_tolerance)
+Verify reloaded model produces identical predictions within explicit tolerance (1e-5). ... ok
+test_schema_version_mismatch_fails_cleanly (test_pipeline.TestSavedModelInterface.test_schema_version_mismatch_fails_cleanly)
+Verify that loading a model with an incompatible schema_version fails with ValueError. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
