@@ -1,0 +1,13 @@
+test_deliberate_failure_on_corrupt_data (test_pipeline.TestMalariaSmokePipeline.test_deliberate_failure_on_corrupt_data)
+Verify that validation checks fail non-zero upon schema corruption. ... ok
+test_fixture_schema_and_boundaries (test_pipeline.TestMalariaSmokePipeline.test_fixture_schema_and_boundaries)
+Verify fixture contains exactly 6 samples with valid schema and group IDs. ... ok
+test_group_split_separation (test_pipeline.TestMalariaSmokePipeline.test_group_split_separation)
+Verify explicit group-based partition without cross-split leakage. ... ok
+test_pipeline_smoke_run (test_pipeline.TestMalariaSmokePipeline.test_pipeline_smoke_run)
+Verify model interface correctness: finite loss, <=20 steps, correct shape. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
