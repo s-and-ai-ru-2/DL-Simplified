@@ -1,0 +1,15 @@
+test_deliberate_assertion_failure (test_pipeline.TestChestXRayRobustness.test_deliberate_assertion_failure)
+Ensure check exits non-zero if expected result is altered. ... ok
+test_fixture_schema_and_boundaries (test_pipeline.TestChestXRayRobustness.test_fixture_schema_and_boundaries)
+Verify fixture contains 6 samples of 4x4 pixels with patient groups. ... ok
+test_group_split_isolation (test_pipeline.TestChestXRayRobustness.test_group_split_isolation)
+Verify train and test partitions share no patient groups. ... ok
+test_order_permutation_invariance_with_stable_ids (test_pipeline.TestChestXRayRobustness.test_order_permutation_invariance_with_stable_ids)
+Robustness Property: ... ok
+test_rejection_of_unsupported_inputs (test_pipeline.TestChestXRayRobustness.test_rejection_of_unsupported_inputs)
+Failure Handling: ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

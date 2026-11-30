@@ -1,0 +1,32 @@
+{
+  "task_id": "R42-T039",
+  "title": "Chest X-ray pneumonia - CNN: Interface robustness smoke pipeline",
+  "repository": "s-and-ai-ru-2/DL-Simplified",
+  "base_branch": "main",
+  "working_branch": "R42-T039",
+  "status": "completed",
+  "simulated_data_only": true,
+  "bounds": {
+    "max_samples": 32,
+    "fixture_samples": 6,
+    "seed": 42,
+    "device": "cpu"
+  },
+  "files_created": [
+    "course-labs/r42-t039/__init__.py",
+    "course-labs/r42-t039/fixture.json",
+    "course-labs/r42-t039/pipeline.py",
+    "course-labs/r42-t039/test_pipeline.py",
+    "course-labs/r42-t039/README.md",
+    "work/R42-T039/environment.txt",
+    "work/R42-T039/test_results.log",
+    "work/R42-T039/summary.json"
+  ],
+  "verification": {
+    "command": "python3 -m unittest discover -s course-labs/r42-t039 -p \"test_*.py\"",
+    "tests_run": 5,
+    "tests_passed": 5,
+    "tests_failed": 0,
+    "tests_errors": 0
+  }
+}
