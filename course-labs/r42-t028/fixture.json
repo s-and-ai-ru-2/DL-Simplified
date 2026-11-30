@@ -1,0 +1,12 @@
+{
+  "data_status": "synthetic_simulated_cpu_smoke_fixture_not_real_dataset",
+  "schema": ["record_id", "group_id", "pixels", "label"],
+  "records": [
+    {"record_id":"z1","group_id":"zero-a","pixels":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"label":0},
+    {"record_id":"z2","group_id":"zero-b","pixels":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"label":0},
+    {"record_id":"z3","group_id":"zero-c","pixels":[[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]],"label":0},
+    {"record_id":"d1","group_id":"diag-a","pixels":[[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]],"label":1},
+    {"record_id":"d2","group_id":"diag-b","pixels":[[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]],"label":1},
+    {"record_id":"d3","group_id":"diag-c","pixels":[[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]],"label":1}
+  ]
+}

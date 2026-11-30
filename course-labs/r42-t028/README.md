@@ -1,0 +1,3 @@
+# R42-T028: synthetic image error analysis
+
+`fixture.json` defines six simulated 4×4 grayscale images with unique record and group IDs (three blank/0, three white-diagonal/1). The report includes stable ID, expected and predicted values, and a reason category for errors; the test injects one deliberate mismatch and verifies aggregate count. These records are not the Bangla digits dataset. Results are pipeline verification only, not model or real-world performance. Run `python3 -m unittest discover -s course-labs/r42-t028 -p "test_*.py"` (standard library, CPU-only); save the Python runtime and actual test output as check evidence.
