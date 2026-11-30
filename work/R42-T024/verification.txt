@@ -1,0 +1,8 @@
+test_exact_reference_vector_and_fixture_evaluation (test_pipeline.TestGTSRBMetrics.test_exact_reference_vector_and_fixture_evaluation) ... ok
+test_zero_denominator_and_invalid_input_handling (test_pipeline.TestGTSRBMetrics.test_zero_denominator_and_invalid_input_handling) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+Python 3.13.15
