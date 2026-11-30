@@ -1,0 +1,8 @@
+[
+  {"record_id": "gt_01", "group_id": "grp_train", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+  {"record_id": "gt_02", "group_id": "grp_train", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1},
+  {"record_id": "gt_03", "group_id": "grp_val", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+  {"record_id": "gt_04", "group_id": "grp_val", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1},
+  {"record_id": "gt_05", "group_id": "grp_test", "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]], "label": 0},
+  {"record_id": "gt_06", "group_id": "grp_test", "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]], "label": 1}
+]

@@ -219,3 +219,4 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 
 > _Banner Credit: [Sahil Kumar](https://github.com/sahil07-rg)_
+- [R42-T024: Evaluation Metric Verification — GTSRB Traffic Signs (CNN)](course-labs/r42-t024/README.md)
