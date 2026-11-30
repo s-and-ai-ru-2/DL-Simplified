@@ -1,0 +1,9 @@
+test_contamination_rejected (test_pipeline.TestWhitespaceVocabPipeline.test_contamination_rejected) ... ok
+test_exact_values_dtype_and_shape (test_pipeline.TestWhitespaceVocabPipeline.test_exact_values_dtype_and_shape) ... ok
+test_unseen_tokens_map_to_unk_and_vocab_immutable (test_pipeline.TestWhitespaceVocabPipeline.test_unseen_tokens_map_to_unk_and_vocab_immutable) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Python 3.13.15
