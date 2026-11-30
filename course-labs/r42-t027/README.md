@@ -1,0 +1,3 @@
+# R42-T027: reproducible text configuration
+
+The JSON-serializable configuration pins schema version, seed, feature order, disjoint train/validation/test IDs, and supported algorithm settings. Unknown, contradictory and malformed split definitions are rejected. `fixture.json` contains six simulated fictional rows and is not a real corpus. This CPU-only standard-library check validates configuration round-tripping, not model performance. Run `python3 -m unittest discover -s course-labs/r42-t027 -p "test_*.py"`; record the Python version with the check evidence. No external data or dependencies are used.
