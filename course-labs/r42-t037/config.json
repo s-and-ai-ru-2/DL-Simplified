@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "feature_ordering": [
+    "px_0_0", "px_0_1", "px_0_2", "px_0_3",
+    "px_1_0", "px_1_1", "px_1_2", "px_1_3",
+    "px_2_0", "px_2_1", "px_2_2", "px_2_3",
+    "px_3_0", "px_3_1", "px_3_2", "px_3_3"
+  ],
+  "split_ids": {
+    "train_groups": ["BATCH-A", "BATCH-B"],
+    "test_groups": ["BATCH-C"]
+  },
+  "algorithm_settings": {
+    "model_type": "linear_autoencoder",
+    "input_dim": 16,
+    "latent_dim": 4,
+    "noise_factor": 0.1,
+    "learning_rate": 0.05,
+    "max_steps": 15
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "task_id": "R42-T037",
+  "title": "Denoising autoencoder - MNIST: Configuration reproducibility",
+  "repository": "s-and-ai-ru-2/DL-Simplified",
+  "base_branch": "main",
+  "working_branch": "R42-T037",
+  "status": "completed",
+  "simulated_data_only": true,
+  "bounds": {
+    "max_samples": 32,
+    "fixture_samples": 6,
+    "seed": 42,
+    "input_dim": 16,
+    "latent_dim": 4,
+    "max_steps": 15,
+    "device": "cpu"
+  },
+  "files_created": [
+    "course-labs/r42-t037/__init__.py",
+    "course-labs/r42-t037/fixture.json",
+    "course-labs/r42-t037/config.json",
+    "course-labs/r42-t037/pipeline.py",
+    "course-labs/r42-t037/test_pipeline.py",
+    "course-labs/r42-t037/README.md",
+    "work/R42-T037/environment.txt",
+    "work/R42-T037/test_results.log",
+    "work/R42-T037/summary.json"
+  ],
+  "verification": {
+    "command": "python3 -m unittest discover -s course-labs/r42-t037 -p \"test_*.py\"",
+    "tests_run": 5,
+    "tests_passed": 5,
+    "tests_failed": 0,
+    "tests_errors": 0
+  }
+}

@@ -1,0 +1,15 @@
+test_contradictory_settings_rejection (test_pipeline.TestDAEReproducibility.test_contradictory_settings_rejection)
+Contradictory splits, invalid latent dimension, or out-of-bound steps must raise ValueError. ... ok
+test_deliberate_assertion_failure (test_pipeline.TestDAEReproducibility.test_deliberate_assertion_failure)
+Ensures test failure when expected result is deliberately altered. ... ok
+test_incompatible_input_shape_rejection (test_pipeline.TestDAEReproducibility.test_incompatible_input_shape_rejection)
+Incompatible image dimensions or corrupt schema must raise ValueError. ... ok
+test_reloaded_configuration_reconstructs_exact_splits_and_predictions (test_pipeline.TestDAEReproducibility.test_reloaded_configuration_reconstructs_exact_splits_and_predictions)
+Reloading serialized config produces bit-identical splits and reconstruction outputs. ... ok
+test_unknown_field_rejection (test_pipeline.TestDAEReproducibility.test_unknown_field_rejection)
+Passing an unrecognized field in configuration must raise ValueError. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.007s
+
+OK
