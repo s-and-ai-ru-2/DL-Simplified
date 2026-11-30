@@ -1,0 +1,3 @@
+# R42-T026: text pipeline smoke test
+
+This standard-library-only CPU check uses a fixed seed, six explicitly simulated fictional records and one deterministic majority-class baseline step. The fixture is not a real news corpus; output verifies the pipeline interface only and makes no accuracy or real-world claim. Schema: `record_id`, `text`, `label`. Split IDs are fixed in `pipeline.py` and kept separate. Run `python3 -m unittest discover -s course-labs/r42-t026 -p "test_*.py"` from the repository root. Python runtime version is recorded with the check evidence; no external packages, network, credentials or GPU are required.
