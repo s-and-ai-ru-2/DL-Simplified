@@ -1,0 +1,44 @@
+[
+  {
+    "record_id": "SYN-AUDIO-001",
+    "group_id": "ARTIST-A",
+    "sample_rate": 8000,
+    "samples": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "label": 0
+  },
+  {
+    "record_id": "SYN-AUDIO-002",
+    "group_id": "ARTIST-A",
+    "sample_rate": 8000,
+    "samples": [-1.0, 1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0],
+    "label": 1
+  },
+  {
+    "record_id": "SYN-AUDIO-003",
+    "group_id": "ARTIST-B",
+    "sample_rate": 8000,
+    "samples": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "label": 0
+  },
+  {
+    "record_id": "SYN-AUDIO-004",
+    "group_id": "ARTIST-B",
+    "sample_rate": 8000,
+    "samples": [-1.0, 1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0],
+    "label": 1
+  },
+  {
+    "record_id": "SYN-AUDIO-005",
+    "group_id": "ARTIST-C",
+    "sample_rate": 8000,
+    "samples": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "label": 0
+  },
+  {
+    "record_id": "SYN-AUDIO-006",
+    "group_id": "ARTIST-C",
+    "sample_rate": 8000,
+    "samples": [-1.0, 1.0, -1.0, 1.0, -1.0, 1.0, -1.0, 1.0],
+    "label": 1
+  }
+]

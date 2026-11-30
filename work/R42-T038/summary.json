@@ -1,0 +1,12 @@
+{
+  "task": "R42-T038",
+  "samples": 6,
+  "sample_rate": 8000,
+  "waveform_length": 8,
+  "injected_error_identified": true,
+  "injected_record_id": "SYN-AUDIO-004",
+  "correct_predictions_excluded_from_errors": true,
+  "aggregate_counts_match_details": true,
+  "simulated_data_labeled": true,
+  "unit_tests_passed": true
+}

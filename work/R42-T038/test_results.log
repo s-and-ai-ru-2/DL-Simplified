@@ -1,0 +1,13 @@
+test_deliberate_assertion_failure (test_pipeline.TestGTZANErrorAnalysis.test_deliberate_assertion_failure)
+Ensure test fails non-zero if expected result is altered. ... ok
+test_error_analysis_report_with_injected_wrong_prediction (test_pipeline.TestGTZANErrorAnalysis.test_error_analysis_report_with_injected_wrong_prediction)
+Verify: ... ok
+test_fixture_schema_and_counts (test_pipeline.TestGTZANErrorAnalysis.test_fixture_schema_and_counts)
+Assert exactly 6 samples, 8000 Hz sample rate, length 8, and valid labels. ... ok
+test_group_partition_isolation (test_pipeline.TestGTZANErrorAnalysis.test_group_partition_isolation)
+Ensure train and test splits do not share any group_id. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
