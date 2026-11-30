@@ -1,0 +1,8 @@
+test_deterministic_disjoint_manifest (test_pipeline.TestFashionMNISTSplitManifest.test_deterministic_disjoint_manifest) ... ok
+test_overlapping_ids_and_groups_rejected (test_pipeline.TestFashionMNISTSplitManifest.test_overlapping_ids_and_groups_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+Python 3.13.15

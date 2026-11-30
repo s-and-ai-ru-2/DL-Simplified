@@ -219,6 +219,4 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 
 > _Banner Credit: [Sahil Kumar](https://github.com/sahil07-rg)_
-
-## Course Labs
-- [R42-T021: Data Contract Validator — DCGAN – MNIST Digits](course-labs/r42-t021/README.md)
+- [R42-T022: Deterministic Split Manifest — Learning-rate Finder Experiment (Fashion-MNIST)](course-labs/r42-t022/README.md)
