@@ -1,0 +1,8 @@
+test_failure_cases_unfitted_empty_and_leakage (test_pipeline.TestIndianCurrencyBaseline.test_failure_cases_unfitted_empty_and_leakage) ... ok
+test_training_only_fit_and_held_out_evaluation (test_pipeline.TestIndianCurrencyBaseline.test_training_only_fit_and_held_out_evaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+Python 3.13.15
