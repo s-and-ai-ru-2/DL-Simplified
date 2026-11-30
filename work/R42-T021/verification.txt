@@ -1,0 +1,8 @@
+test_missing_id_malformed_fields_and_duplicate_id_report_specific_reasons (test_pipeline.TestDCGANMNISTContract.test_missing_id_malformed_fields_and_duplicate_id_report_specific_reasons) ... ok
+test_valid_fixture_and_splits_pass (test_pipeline.TestDCGANMNISTContract.test_valid_fixture_and_splits_pass) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+Python 3.13.15
