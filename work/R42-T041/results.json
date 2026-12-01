@@ -1,0 +1,20 @@
+{
+  "expected_valid_fixture_issues": 0,
+  "actual_valid_fixture_issues": [],
+  "invalid_examples": {
+    "missing_id": [
+      {
+        "record_id": "<missing>",
+        "field": "record_id",
+        "reason": "must be a non-empty string"
+      }
+    ],
+    "malformed_label": [
+      {
+        "record_id": "synthetic-0-1",
+        "field": "label",
+        "reason": "must be integer class 0 or 1"
+      }
+    ]
+  }
+}
