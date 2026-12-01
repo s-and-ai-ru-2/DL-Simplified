@@ -1,0 +1,6 @@
+{"columns": {"record_id": "str, unique, non-empty",
+             "text": "str, non-empty",
+             "label": "int in {0, 1}"},
+ "optional_columns": {"group_id": "str; records sharing it stay in one split",
+                      "timestamp": "sortable str; if present, splits are chronological (train < val < test)"},
+ "simulated": true}

@@ -1,0 +1,27 @@
+Expected nonzero exit after mutating one expected fixture label.
+.....F.
+======================================================================
+FAIL: test_six_record_fixture_is_valid (test_validator.ValidatorTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/m_/4l0lhjks033b1fm6xxpgjm2c0000gn/T/tmp12_jblni/test_validator.py", line 13, in test_six_record_fixture_is_valid
+    self.assertEqual([record["label"] for record in records], [0, 0, 0, 1, 1, 0])
+AssertionError: Lists differ: [0, 0, 0, 1, 1, 1] != [0, 0, 0, 1, 1, 0]
+
+First differing element 5:
+1
+0
+
+- [0, 0, 0, 1, 1, 1]
+?                 ^
+
++ [0, 0, 0, 1, 1, 0]
+?                 ^
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=1)
+
+exit_status=1

@@ -1,0 +1,798 @@
+[
+  {
+    "case": "good fixture",
+    "input": [
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r2",
+        "group_id": "g1",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r3",
+        "group_id": "g2",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r4",
+        "group_id": "g2",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r5",
+        "group_id": "g3",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r6",
+        "group_id": "g3",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      }
+    ],
+    "expected_failures": [],
+    "actual_failures": [],
+    "valid_count": 6,
+    "total": 6,
+    "match": true
+  },
+  {
+    "case": "missing label",
+    "input": [
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "record_id": "r2",
+        "group_id": "g1",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r3",
+        "group_id": "g2",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r4",
+        "group_id": "g2",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r5",
+        "group_id": "g3",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r6",
+        "group_id": "g3",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      }
+    ],
+    "expected_failures": [
+      [
+        "r1",
+        "label",
+        "missing field"
+      ]
+    ],
+    "actual_failures": [
+      [
+        "r1",
+        "label",
+        "missing field"
+      ]
+    ],
+    "valid_count": 5,
+    "total": 6,
+    "match": true
+  },
+  {
+    "case": "15 pixels",
+    "input": [
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r2",
+        "group_id": "g1",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r3",
+        "group_id": "g2",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r4",
+        "group_id": "g2",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r5",
+        "group_id": "g3",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r6",
+        "group_id": "g3",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      }
+    ],
+    "expected_failures": [
+      [
+        "r3",
+        "pixels",
+        "expected 16 values, got 15"
+      ]
+    ],
+    "actual_failures": [
+      [
+        "r3",
+        "pixels",
+        "expected 16 values, got 15"
+      ]
+    ],
+    "valid_count": 5,
+    "total": 6,
+    "match": true
+  },
+  {
+    "case": "pixel 300",
+    "input": [
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r2",
+        "group_id": "g1",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r3",
+        "group_id": "g2",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r4",
+        "group_id": "g2",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          300,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r5",
+        "group_id": "g3",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r6",
+        "group_id": "g3",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      }
+    ],
+    "expected_failures": [
+      [
+        "r4",
+        "pixels",
+        "value 300 at index 5 outside 0-255"
+      ]
+    ],
+    "actual_failures": [
+      [
+        "r4",
+        "pixels",
+        "value 300 at index 5 outside 0-255"
+      ]
+    ],
+    "valid_count": 5,
+    "total": 6,
+    "match": true
+  },
+  {
+    "case": "duplicate id",
+    "input": [
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r1",
+        "group_id": "g1",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r3",
+        "group_id": "g2",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r4",
+        "group_id": "g2",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      },
+      {
+        "record_id": "r5",
+        "group_id": "g3",
+        "pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "label": 0
+      },
+      {
+        "record_id": "r6",
+        "group_id": "g3",
+        "pixels": [
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255,
+          0,
+          0,
+          0,
+          0,
+          255
+        ],
+        "label": 1
+      }
+    ],
+    "expected_failures": [
+      [
+        "r1",
+        "record_id",
+        "duplicate record_id"
+      ],
+      [
+        "r1",
+        "record_id",
+        "duplicate record_id"
+      ]
+    ],
+    "actual_failures": [
+      [
+        "r1",
+        "record_id",
+        "duplicate record_id"
+      ],
+      [
+        "r1",
+        "record_id",
+        "duplicate record_id"
+      ]
+    ],
+    "valid_count": 4,
+    "total": 6,
+    "match": true
+  }
+]

@@ -1,0 +1,22 @@
+test_fixture_pixels (test_validator.TestFixture.test_fixture_pixels) ... ok
+test_fixture_shape (test_validator.TestFixture.test_fixture_shape) ... ok
+test_split_separation_is_explicit (test_validator.TestFixture.test_split_separation_is_explicit) ... ok
+test_bad_label_value (test_validator.TestValidatorFailures.test_bad_label_value) ... ok
+test_boolean_label_rejected (test_validator.TestValidatorFailures.test_boolean_label_rejected) ... ok
+test_duplicate_record_id_reports_both (test_validator.TestValidatorFailures.test_duplicate_record_id_reports_both) ... ok
+test_missing_label (test_validator.TestValidatorFailures.test_missing_label) ... ok
+test_missing_pixels (test_validator.TestValidatorFailures.test_missing_pixels) ... ok
+test_multiple_failures_on_one_record_all_listed (test_validator.TestValidatorFailures.test_multiple_failures_on_one_record_all_listed) ... ok
+test_no_record_silently_dropped (test_validator.TestValidatorFailures.test_no_record_silently_dropped) ... ok
+test_non_dict_record_is_reported_not_dropped (test_validator.TestValidatorFailures.test_non_dict_record_is_reported_not_dropped) ... ok
+test_non_int_pixel (test_validator.TestValidatorFailures.test_non_int_pixel) ... ok
+test_pixel_out_of_range (test_validator.TestValidatorFailures.test_pixel_out_of_range) ... ok
+test_undeclared_group (test_validator.TestValidatorFailures.test_undeclared_group) ... ok
+test_wrong_pixel_count (test_validator.TestValidatorFailures.test_wrong_pixel_count) ... ok
+test_good_fixture_has_no_failures (test_validator.TestValidatorPasses.test_good_fixture_has_no_failures) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
+exit code: 0

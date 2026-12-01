@@ -1,0 +1,1 @@
+{"train": ["t1", "t2", "t3", "t6"], "validation": ["t5"], "test": ["t4"]}
