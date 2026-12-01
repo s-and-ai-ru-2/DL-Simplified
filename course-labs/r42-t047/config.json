@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "data_origin": "synthetic_cpu_smoke_fixture",
+  "feature_ordering": "row_major_4x4_grayscale",
+  "input_shape": [4, 4],
+  "splits": {
+    "train": ["rec_001", "rec_004"],
+    "validation": ["rec_002", "rec_005"],
+    "test": ["rec_003", "rec_006"]
+  },
+  "algorithm": {
+    "name": "diagonal_mean_cnn_smoke",
+    "kernel_size": 4,
+    "threshold": 127.5,
+    "device": "cpu"
+  }
+}

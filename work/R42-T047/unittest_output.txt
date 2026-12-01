@@ -1,0 +1,11 @@
+test_fixture_contract_and_counts (test_pipeline.TestYogaPoseCNNConfigPipeline.test_fixture_contract_and_counts) ... ok
+test_reject_contradictory_device (test_pipeline.TestYogaPoseCNNConfigPipeline.test_reject_contradictory_device) ... ok
+test_reject_contradictory_splits (test_pipeline.TestYogaPoseCNNConfigPipeline.test_reject_contradictory_splits) ... ok
+test_reject_incompatible_input_shape (test_pipeline.TestYogaPoseCNNConfigPipeline.test_reject_incompatible_input_shape) ... ok
+test_reject_unknown_field (test_pipeline.TestYogaPoseCNNConfigPipeline.test_reject_unknown_field) ... ok
+test_reproducible_roundtrip_predictions (test_pipeline.TestYogaPoseCNNConfigPipeline.test_reproducible_roundtrip_predictions) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.048s
+
+OK

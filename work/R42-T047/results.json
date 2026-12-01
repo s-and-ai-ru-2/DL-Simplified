@@ -1,0 +1,54 @@
+{
+  "verification_notice": "Pipeline verification on synthetic 4x4 fixture only; not real-world or clinical performance.",
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "environment": {
+    "python_version": "3.14.7",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "dependencies": "standard-library-only"
+  },
+  "splits": {
+    "train": [
+      {
+        "record_id": "rec_001",
+        "group_id": "grp_a",
+        "expected_label": 0,
+        "predicted_label": 0
+      },
+      {
+        "record_id": "rec_004",
+        "group_id": "grp_a",
+        "expected_label": 1,
+        "predicted_label": 1
+      }
+    ],
+    "validation": [
+      {
+        "record_id": "rec_002",
+        "group_id": "grp_b",
+        "expected_label": 0,
+        "predicted_label": 0
+      },
+      {
+        "record_id": "rec_005",
+        "group_id": "grp_b",
+        "expected_label": 1,
+        "predicted_label": 1
+      }
+    ],
+    "test": [
+      {
+        "record_id": "rec_003",
+        "group_id": "grp_c",
+        "expected_label": 0,
+        "predicted_label": 0
+      },
+      {
+        "record_id": "rec_006",
+        "group_id": "grp_c",
+        "expected_label": 1,
+        "predicted_label": 1
+      }
+    ]
+  }
+}

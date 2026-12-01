@@ -1,0 +1,220 @@
+{
+  "config": {
+    "schema_version": "1.0.0",
+    "seed": 42,
+    "data_origin": "synthetic_cpu_smoke_fixture",
+    "feature_ordering": "row_major_4x4_grayscale",
+    "input_shape": [
+      4,
+      4
+    ],
+    "splits": {
+      "train": [
+        "rec_001",
+        "rec_004"
+      ],
+      "validation": [
+        "rec_002",
+        "rec_005"
+      ],
+      "test": [
+        "rec_003",
+        "rec_006"
+      ]
+    },
+    "algorithm": {
+      "name": "diagonal_mean_cnn_smoke",
+      "kernel_size": 4,
+      "threshold": 127.5,
+      "device": "cpu"
+    }
+  },
+  "fixture": [
+    {
+      "record_id": "rec_001",
+      "group_id": "grp_a",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "rec_002",
+      "group_id": "grp_b",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "rec_003",
+      "group_id": "grp_c",
+      "pixels": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "label": 0
+    },
+    {
+      "record_id": "rec_004",
+      "group_id": "grp_a",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "rec_005",
+      "group_id": "grp_b",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    },
+    {
+      "record_id": "rec_006",
+      "group_id": "grp_c",
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          255,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "label": 1
+    }
+  ]
+}
