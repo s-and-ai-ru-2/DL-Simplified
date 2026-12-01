@@ -1,0 +1,10 @@
+test_fixture_schema_and_split_separation (test_pipeline.TestTransferLearningPerturbation.test_fixture_schema_and_split_separation) ... ok
+test_record_order_perturbation_preserves_id_aligned_predictions (test_pipeline.TestTransferLearningPerturbation.test_record_order_perturbation_preserves_id_aligned_predictions) ... ok
+test_reject_missing_field (test_pipeline.TestTransferLearningPerturbation.test_reject_missing_field) ... ok
+test_reject_shape_mismatch (test_pipeline.TestTransferLearningPerturbation.test_reject_shape_mismatch) ... ok
+test_reject_unseen_label_and_group_leakage (test_pipeline.TestTransferLearningPerturbation.test_reject_unseen_label_and_group_leakage) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

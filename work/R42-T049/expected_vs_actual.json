@@ -1,0 +1,78 @@
+{
+  "expected": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "order_invariant_after_id_alignment": true,
+    "record_count": 6
+  },
+  "actual": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "notice": "Synthetic 4x4 grayscale fixture verification only; not CIFAR-10 performance or broad adversarial robustness.",
+    "seed": 42,
+    "split_counts": {
+      "train": 2,
+      "validation": 2,
+      "test": 2
+    },
+    "original_order_ids": [
+      "syn_001",
+      "syn_002",
+      "syn_003",
+      "syn_004",
+      "syn_005",
+      "syn_006"
+    ],
+    "reordered_ids": [
+      "syn_004",
+      "syn_002",
+      "syn_003",
+      "syn_005",
+      "syn_001",
+      "syn_006"
+    ],
+    "order_invariant_after_id_alignment": true,
+    "predictions_by_id": {
+      "syn_001": {
+        "group_id": "grp_train_0",
+        "split": "train",
+        "expected": 0,
+        "mobilenet_smoke_pred": 0,
+        "resnet_smoke_pred": 0
+      },
+      "syn_002": {
+        "group_id": "grp_train_1",
+        "split": "train",
+        "expected": 1,
+        "mobilenet_smoke_pred": 1,
+        "resnet_smoke_pred": 1
+      },
+      "syn_003": {
+        "group_id": "grp_val_0",
+        "split": "validation",
+        "expected": 0,
+        "mobilenet_smoke_pred": 0,
+        "resnet_smoke_pred": 0
+      },
+      "syn_004": {
+        "group_id": "grp_val_1",
+        "split": "validation",
+        "expected": 1,
+        "mobilenet_smoke_pred": 1,
+        "resnet_smoke_pred": 1
+      },
+      "syn_005": {
+        "group_id": "grp_test_0",
+        "split": "test",
+        "expected": 0,
+        "mobilenet_smoke_pred": 0,
+        "resnet_smoke_pred": 0
+      },
+      "syn_006": {
+        "group_id": "grp_test_1",
+        "split": "test",
+        "expected": 1,
+        "mobilenet_smoke_pred": 1,
+        "resnet_smoke_pred": 1
+      }
+    }
+  }
+}

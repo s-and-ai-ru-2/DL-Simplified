@@ -219,3 +219,6 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 
 > _Banner Credit: [Sahil Kumar](https://github.com/sahil07-rg)_
+
+## Course Labs
+- [R42-T049: Transfer learning comparison – MobileNet vs ResNet on CIFAR-10 (Input Perturbation Test)](course-labs/r42-t049/README.md)
