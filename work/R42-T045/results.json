@@ -1,0 +1,41 @@
+{
+  "expected": {
+    "shape": [
+      4,
+      4,
+      1
+    ],
+    "dtype": "float32",
+    "channel_axis": 2,
+    "diagonal": 1.0,
+    "off_diagonal": 0.0
+  },
+  "actual": {
+    "shape": [
+      4,
+      4,
+      1
+    ],
+    "dtype": "float32",
+    "channel_axis": 2,
+    "values": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "contamination_probe": "duplicate record or shared group across splits raises ValueError"
+}

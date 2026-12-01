@@ -1,0 +1,16 @@
+Expected nonzero exit after mutating expected diagonal values.
+......F.
+======================================================================
+FAIL: test_values_dtype_shape_and_channel_axis_are_explicit (test_preprocess.PreprocessingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/m_/4l0lhjks033b1fm6xxpgjm2c0000gn/T/tmp1xfh9_k9/test_preprocess.py", line 27, in test_values_dtype_shape_and_channel_axis_are_explicit
+    self.assertEqual(tensor.at(row, column, 0), 0.5 if row == column else 0.0)
+AssertionError: 1.0 != 0.5
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1)
+
+exit_status=1
