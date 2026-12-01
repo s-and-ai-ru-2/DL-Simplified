@@ -219,3 +219,6 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 
 > _Banner Credit: [Sahil Kumar](https://github.com/sahil07-rg)_
+
+## Course Labs
+- [R42-T048: Data augmentation study – small image set (Error-Analysis Report)](course-labs/r42-t048/README.md)

@@ -1,0 +1,41 @@
+{
+  "expected": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "total_evaluated": 6,
+    "correct_count": 5,
+    "error_count": 1,
+    "injected_record_id": "syn_006",
+    "injected_reason_category": "false_negative_missed_signal"
+  },
+  "actual": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "notice": "Synthetic 4x4 grayscale fixture verification only; not real-world data augmentation performance.",
+    "seed": 42,
+    "split_counts": {
+      "train": 2,
+      "validation": 2,
+      "test": 2
+    },
+    "injected_overrides": {
+      "syn_006": 0
+    },
+    "error_report": {
+      "total_evaluated": 6,
+      "correct_count": 5,
+      "error_count": 1,
+      "reason_counts": {
+        "false_negative_missed_signal": 1
+      },
+      "errors": [
+        {
+          "record_id": "syn_006",
+          "group_id": "grp_test_1",
+          "split": "test",
+          "expected": 1,
+          "predicted": 0,
+          "reason_category": "false_negative_missed_signal"
+        }
+      ]
+    }
+  }
+}

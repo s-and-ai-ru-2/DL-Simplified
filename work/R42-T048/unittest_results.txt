@@ -1,0 +1,10 @@
+test_failure_on_invalid_shape_and_group_leakage (test_pipeline.TestDataAugmentationErrorAnalysis.test_failure_on_invalid_shape_and_group_leakage) ... ok
+test_failure_on_unknown_override_id (test_pipeline.TestDataAugmentationErrorAnalysis.test_failure_on_unknown_override_id) ... ok
+test_fixture_schema_and_split_counts (test_pipeline.TestDataAugmentationErrorAnalysis.test_fixture_schema_and_split_counts) ... ok
+test_injected_error_reported_and_correct_omitted (test_pipeline.TestDataAugmentationErrorAnalysis.test_injected_error_reported_and_correct_omitted) ... ok
+test_zero_errors_when_no_injection (test_pipeline.TestDataAugmentationErrorAnalysis.test_zero_errors_when_no_injection) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
