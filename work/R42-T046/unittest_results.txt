@@ -1,0 +1,9 @@
+test_failure_on_group_leakage (test_pipeline.TestWeatherCnnSmokePipeline.test_failure_on_group_leakage) ... ok
+test_failure_on_invalid_shape (test_pipeline.TestWeatherCnnSmokePipeline.test_failure_on_invalid_shape) ... ok
+test_fixture_schema_and_counts (test_pipeline.TestWeatherCnnSmokePipeline.test_fixture_schema_and_counts) ... ok
+test_smoke_run_deterministic_and_finite (test_pipeline.TestWeatherCnnSmokePipeline.test_smoke_run_deterministic_and_finite) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

@@ -1,0 +1,35 @@
+{
+  "expected": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "steps_executed": 2,
+    "test_prediction_shape": [
+      2
+    ],
+    "finite_outputs": true
+  },
+  "actual": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "seed": 42,
+    "split_counts": {
+      "train": 2,
+      "val": 2,
+      "test": 2
+    },
+    "train_metrics": {
+      "model_label": "TinyCpuConvBaseline (naive-synthetic-pipeline-verification-only)",
+      "steps_executed": 2,
+      "final_train_loss": 0.705725
+    },
+    "val_predictions": [
+      0.500078,
+      0.500078
+    ],
+    "test_predictions": [
+      0.500078,
+      0.500078
+    ],
+    "test_prediction_shape": [
+      2
+    ]
+  }
+}

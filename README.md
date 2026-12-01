@@ -219,3 +219,6 @@ If you'd like to contact me, you can reach me through my social media handles.
 
 
 > _Banner Credit: [Sahil Kumar](https://github.com/sahil07-rg)_
+
+## Course Labs
+- [R42-T046: Weather images – CNN (Bounded CPU Smoke Run)](course-labs/r42-t046/README.md)
