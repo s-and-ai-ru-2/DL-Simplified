@@ -1,0 +1,16 @@
+Expected nonzero exit after mutating expected held-out accuracy.
+...F.
+======================================================================
+FAIL: test_predictions_and_accuracy_use_fixed_test_records (test_baseline.BaselineTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/m_/4l0lhjks033b1fm6xxpgjm2c0000gn/T/tmp52mdtfbj/test_baseline.py", line 39, in test_predictions_and_accuracy_use_fixed_test_records
+    self.assertEqual(result["test_accuracy"], 1.0)
+AssertionError: 0.0 != 1.0
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+FAILED (failures=1)
+
+exit_status=1

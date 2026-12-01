@@ -1,0 +1,46 @@
+{
+  "expected": {
+    "model_class": 0,
+    "train_ids": [
+      "synthetic-0-1",
+      "synthetic-0-2",
+      "synthetic-1-1",
+      "synthetic-1-2"
+    ],
+    "validation_ids": [
+      "synthetic-0-3"
+    ],
+    "test_ids": [
+      "synthetic-1-3"
+    ],
+    "test_accuracy": 0.0
+  },
+  "actual": {
+    "model": {
+      "class": 0,
+      "training_counts": {
+        "0": 2,
+        "1": 2
+      }
+    },
+    "train_ids": [
+      "synthetic-0-1",
+      "synthetic-0-2",
+      "synthetic-1-1",
+      "synthetic-1-2"
+    ],
+    "validation_ids": [
+      "synthetic-0-3"
+    ],
+    "test_ids": [
+      "synthetic-1-3"
+    ],
+    "test_truth": [
+      1
+    ],
+    "test_predictions": [
+      0
+    ],
+    "test_accuracy": 0.0
+  }
+}
