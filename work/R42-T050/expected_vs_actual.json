@@ -1,0 +1,58 @@
+{
+  "expected": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "schema_version": "1.0.0",
+    "format": "json_mlp_v1",
+    "max_abs_diff_lte": 1e-09
+  },
+  "actual": {
+    "purpose": "PIPELINE_VERIFICATION_ONLY",
+    "notice": "Synthetic 4x4 grayscale fixture verification only; not real-world MNIST performance.",
+    "seed": 42,
+    "schema_version": "1.0.0",
+    "format": "json_mlp_v1",
+    "tolerance": 1e-09,
+    "max_abs_diff": 0.0,
+    "split_counts": {
+      "train": 2,
+      "validation": 2,
+      "test": 2
+    },
+    "before_predictions": {
+      "syn_003": {
+        "probability": 0.2290772406257941,
+        "predicted_label": 0
+      },
+      "syn_004": {
+        "probability": 0.9497617091116562,
+        "predicted_label": 1
+      },
+      "syn_005": {
+        "probability": 0.2290772406257941,
+        "predicted_label": 0
+      },
+      "syn_006": {
+        "probability": 0.9497617091116562,
+        "predicted_label": 1
+      }
+    },
+    "after_predictions": {
+      "syn_003": {
+        "probability": 0.2290772406257941,
+        "predicted_label": 0
+      },
+      "syn_004": {
+        "probability": 0.9497617091116562,
+        "predicted_label": 1
+      },
+      "syn_005": {
+        "probability": 0.2290772406257941,
+        "predicted_label": 0
+      },
+      "syn_006": {
+        "probability": 0.9497617091116562,
+        "predicted_label": 1
+      }
+    }
+  }
+}

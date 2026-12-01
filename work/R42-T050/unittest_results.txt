@@ -1,0 +1,10 @@
+test_fixture_schema_and_split_separation (test_pipeline.TestSavedMlpPipelineInterface.test_fixture_schema_and_split_separation) ... ok
+test_reject_invalid_inference_input_and_group_leakage (test_pipeline.TestSavedMlpPipelineInterface.test_reject_invalid_inference_input_and_group_leakage) ... ok
+test_reject_pickle_format (test_pipeline.TestSavedMlpPipelineInterface.test_reject_pickle_format) ... ok
+test_reject_schema_version_and_shape_mismatch (test_pipeline.TestSavedMlpPipelineInterface.test_reject_schema_version_and_shape_mismatch) ... ok
+test_save_load_roundtrip_without_training_data (test_pipeline.TestSavedMlpPipelineInterface.test_save_load_roundtrip_without_training_data) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
