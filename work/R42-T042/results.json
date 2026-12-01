@@ -1,0 +1,43 @@
+{
+  "expected_manifest": {
+    "seed": 42,
+    "ratios": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "train": [
+      "t2",
+      "t6",
+      "t1"
+    ],
+    "validation": [
+      "t3",
+      "t5"
+    ],
+    "test": [
+      "t4"
+    ]
+  },
+  "actual_manifest": {
+    "seed": 42,
+    "ratios": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "train": [
+      "t2",
+      "t6",
+      "t1"
+    ],
+    "validation": [
+      "t3",
+      "t5"
+    ],
+    "test": [
+      "t4"
+    ]
+  },
+  "validated": true
+}

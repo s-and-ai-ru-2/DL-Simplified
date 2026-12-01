@@ -1,0 +1,26 @@
+Expected nonzero exit after mutating one expected ID.
+.F....
+======================================================================
+FAIL: test_fixed_fixture_has_exact_deterministic_manifest (test_splitter.SplitterTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/m_/4l0lhjks033b1fm6xxpgjm2c0000gn/T/tmp39mul_w1/test_splitter.py", line 12, in test_fixed_fixture_has_exact_deterministic_manifest
+    self.assertEqual(manifest, {
+AssertionError: {'see[46 chars]['t2', 't6', 't1'], 'validation': ['t3', 't5'], 'test': ['t4']} != {'see[46 chars]['t2', 't6', 't4'], 'validation': ['t3', 't5'], 'test': ['t4']}
+  {'ratios': [0.5, 0.25, 0.25],
+   'seed': 42,
+   'test': ['t4'],
+-  'train': ['t2', 't6', 't1'],
+?                          ^
+
++  'train': ['t2', 't6', 't4'],
+?                          ^
+
+   'validation': ['t3', 't5']}
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=1)
+
+exit_status=1
